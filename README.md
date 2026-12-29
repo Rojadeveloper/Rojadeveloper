@@ -23,15 +23,27 @@ Actualmente busco fortalecer mis fundamentos técnicos y acumular experiencia pr
 
 ---
 
-### 📂 Projects & Labs · Proyectos y Laboratorios
+### 📂 Portfolio & Repositories · Portafolio y Repositorios
 
-Actualmente estoy consolidando la evidencia práctica de mi formación técnica antes de publicar mis primeras aplicaciones Full Stack completas:
+Mi trabajo en GitHub está organizado en tres niveles para separar la práctica técnica de las aplicaciones completas:
 
-| Repositorio | Enfoque Técnico | Estado |
+#### 01. Personal Projects · Proyectos Personales
+*Aplicaciones desarrolladas por iniciativa propia para resolver problemas reales e integrar distintas capas del stack.*
+> 📌 **En desarrollo:** Actualmente consolidando la base técnica en mis laboratorios antes de publicar mis primeras aplicaciones Full Stack completas.
+
+#### 02. Learning Repositories · Laboratorios de Aprendizaje
+*Repositorios organizados por área técnica que contienen únicamente laboratorios resueltos de forma autónoma (sin código guiado).*
+
+| Repositorio | Área y Plan de Estudios | Estado |
 | :--- | :--- | :--- |
-| **web-frontend-labs** | Maquetación semántica, diseño responsivo y manipulación del DOM con HTML, CSS y JavaScript. | 🚧 En progreso |
-| **databases-and-bash-labs** | Diseño de esquemas relacionales, consultas SQL en PostgreSQL y automatización con Bash Scripting. | 🚧 En progreso |
-| **python-foundations-labs** | Lógica de programación, estructuras de datos y scripts utilitarios en Python. | 🚧 En progreso |
+| **python-foundations-labs** | Fundamentos de programación, lógica y estructuras de datos con Python. | 🚧 En progreso |
+| **web-frontend-labs** | Diseño web responsivo (HTML, CSS, JS) y bibliotecas de desarrollo front-end. | 🚧 En progreso |
+| **relational-databases-labs** | Modelado relacional, consultas SQL (PostgreSQL) y Bash Scripting. | 🚧 En progreso |
+| **backend-apis-labs** | Desarrollo back-end, creación de APIs REST y gestión de datos. | 🚧 En progreso |
+
+#### 03. Academic Projects · Proyectos Académicos
+*Sistemas desarrollados durante mi carrera universitaria.*
+> 🔒 **En revisión:** Mis proyectos universitarios previos se mantienen en privado mientras selecciono y refactorizo aquellos que aporten valor real al portafolio.
 
 ---
 
@@ -58,4 +70,5 @@ Aprender a programar implica experimentar, resolver problemas reales, cometer er
 ---
 
 *Gracias por visitar mi perfil.*
+
 
