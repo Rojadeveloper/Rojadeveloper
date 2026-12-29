@@ -73,7 +73,7 @@ Creo que aprender a programar implica experimentar, resolver problemas, cometer 
 
 - **GitHub:** [@Rojadeveloper](https://github.com/Rojadeveloper)
 - **LinkedIn:** [Agregar perfil de LinkedIn]
-- **Email:** [Agregar correo profesional]
+- **Email:** [jesusroja.dev@gmail.com]
 
 ---
 
