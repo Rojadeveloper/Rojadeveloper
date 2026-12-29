@@ -36,7 +36,7 @@ Mi trabajo en GitHub está organizado en tres niveles para separar la práctica 
 
 | Repositorio | Área y Plan de Estudios | Estado |
 | :--- | :--- | :--- |
-| **[python-foundations-labs](https://github.com)** | Fundamentos de programación, lógica y estructuras de datos con Python. | 🟢 Activo |
+| **[python-foundations-labs](https://github.com/Rojadeveloper/python-foundations-labs)** | Fundamentos de programación, lógica y estructuras de datos con Python. | 🟢 Activo |
 | **web-frontend-labs** | Diseño web responsivo (HTML, CSS, JS) y bibliotecas de desarrollo front-end. | 🚧 En progreso |
 | **relational-databases-labs** | Modelado relacional, consultas SQL (PostgreSQL) y Bash Scripting. | 🚧 En progreso |
 | **backend-apis-labs** | Desarrollo back-end, creación de APIs REST y gestión de datos. | 🚧 En progreso |
