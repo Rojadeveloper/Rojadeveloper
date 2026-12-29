@@ -1,61 +1,82 @@
 # ¡Hola! Soy Jesús Roja 👋
 
-**Full Stack Developer in Training**
+### Full Stack Developer in Training
 
 Aprendiendo, construyendo y mejorando un proyecto a la vez.
 
-Soy estudiante de desarrollo de software y actualmente estoy enfocado en formarme como desarrollador Full Stack Web.
+Soy estudiante de Ingeniería de Sistemas y actualmente estoy enfocado en mi formación como desarrollador Full Stack Web.
 
-Me gusta aprender poniendo en práctica lo que estudio, desarrollar proyectos y entender cómo funcionan las cosas detrás del código. Mi objetivo es seguir mejorando mis habilidades y convertir mis conocimientos en aplicaciones útiles y funcionales.
+Me gusta aprender construyendo proyectos, experimentar con diferentes tecnologías y comprender cómo funciona el software, desde la interfaz hasta la lógica del backend y las bases de datos.
+
+Mi objetivo es convertir lo que voy aprendiendo en aplicaciones funcionales, fortalecer mis habilidades como desarrollador y prepararme para mi primera oportunidad profesional en el mundo del desarrollo de software.
 
 ---
 
 ## 👨‍💻 About Me | Sobre mí
 
-- Actualmente estoy enfocado en el desarrollo web Full Stack.
-- Aprendo mediante cursos, laboratorios y proyectos prácticos.
-- Me interesa tanto el desarrollo frontend como el backend.
-- Disfruto resolver problemas y experimentar con nuevas tecnologías.
-- Busco mejorar continuamente mis habilidades como desarrollador.
+- 🎓 Estudiante de Ingeniería de Sistemas.
+- 💻 Enfocado en el desarrollo Full Stack Web.
+- 📚 Aprendo mediante cursos, laboratorios y proyectos prácticos.
+- 🔍 Interesado en comprender cómo funcionan las aplicaciones desde el frontend hasta el backend.
+- 🚀 Buscando nuevos desafíos para seguir mejorando como desarrollador.
 
-## 🛠️ Technologies & Tools | Tecnologías y herramientas
+---
 
-**Actualmente estoy trabajando con:**
+## 🛠️ Tech Stack | Tecnologías y herramientas
 
+### Frontend
 - HTML
 - CSS
 - JavaScript
+
+### Backend & Programming
 - Python
-- SQL
-- Bash
-
-**También he estudiado:**
-
 - C#
 - Java
+- Bash
+
+### Databases
+- Relational Databases
+- SQL
+
+*Estas son tecnologías con las que he estudiado o estoy practicando. Su dominio y aplicación se irán reflejando en mis proyectos.*
+
+---
 
 ## 🚀 Featured Projects | Proyectos destacados
 
-Aquí encontrarás algunos de mis proyectos y trabajos prácticos seleccionados, donde aplico los conocimientos que voy adquiriendo durante mi formación.
+Aquí encontrarás proyectos que representan mi aprendizaje, las tecnologías que estoy utilizando y mi evolución como desarrollador.
 
-<!-- Agregar proyectos destacados cuando estén revisados y documentados -->
+<!-- Incorporar aquí los proyectos seleccionados y revisados -->
+
+---
 
 ## 📚 Currently Learning | Aprendiendo actualmente
 
-- Frontend Web Development
 - JavaScript
+- Frontend Web Development
 - Relational Databases
 - Backend Development
 - Bash Scripting
 
+---
+
 ## 🎯 My Goal | Mi objetivo
 
-Seguir creciendo como desarrollador, fortalecer mis fundamentos de programación y adquirir la experiencia necesaria para construir aplicaciones Full Stack completas.
+Seguir creciendo como desarrollador Full Stack, fortalecer mis fundamentos de programación y adquirir la experiencia necesaria para construir aplicaciones web completas.
 
-Creo que la mejor manera de aprender a programar es construyendo, equivocándose y mejorando en cada proyecto.
+Creo que aprender a programar implica experimentar, resolver problemas, cometer errores y encontrar mejores formas de hacer las cosas.
 
 ---
 
-**Thanks for visiting my profile!** 👋
+## 🤝 Let's Connect | Conectemos
 
-*¡Gracias por visitar mi perfil!*
+- **GitHub:** [@Rojadeveloper](https://github.com/Rojadeveloper)
+- **LinkedIn:** [Agregar perfil de LinkedIn]
+- **Email:** [Agregar correo profesional]
+
+---
+
+*Thanks for visiting my profile!*
+
+¡Gracias por visitar mi perfil! 👋
